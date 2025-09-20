@@ -1,18 +1,8 @@
-﻿# Ignore Python cache & bytecode
-__pycache__/
-*.pyc
+﻿# Ignore everything
+*
 
-# Ignore Jupyter notebook checkpoints
-.ipynb_checkpoints/
+# But not these
+!.gitignore
+!sales.ipynb
+!Sales_Data/
 
-# Ignore system files
-.DS_Store
-Thumbs.db
-
-# Ignore VSCode settings
-.vscode/
-
-# Ignore your output folder (if you don’t want to push plots/reports)
-SalesAnalysis/Output/
-
-Pandas-Data-Science-Tasks/
